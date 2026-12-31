@@ -541,7 +541,7 @@ new one. Host-specific values do not belong in a version-controlled file.
 ## Conventions
 
 - **GPL-3.0** licensed.
-- Feature branches only; never commit to `main` directly. Do not push automatically. Lint before committing.
+- Feature branches only; never commit to `main` directly. Push, PR and merge per `~/git/CLAUDE.md` ("Munkamódszer 2027-től"). Lint before committing.
 - **NEVER use `git stash` here — work on ONE branch at a time** (the Creator's rule, 2026-08-13, after it
   cost real work). What went wrong: a `stash` + `rebase` + `stash pop` hit a conflict in an *unrelated*
   file, and the follow-up `stash drop` silently discarded the actual edits too. The stash also swept up
